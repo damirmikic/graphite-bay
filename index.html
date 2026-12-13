@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphite Bay</title>
+<meta name="description" content="Graphite Bay: a pencil-drawn comic-book brawler. Punch your way through 3 issues and 36 panels as the Sailor to free Graphite Bay from the Admiral's Garrison.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Graphite Bay">
+<meta property="og:description" content="A pencil-drawn comic-book brawler. Punch your way through 3 issues and free Graphite Bay.">
+<meta property="og:image" content="assets/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="rot">Turn your phone sideways for a bigger view ↻</div>
+<button id="bPause" type="button" aria-label="Pause game" title="Pause (P / Esc)">⏸</button>
+<button id="bMute" type="button" aria-label="Toggle sound" title="Sound (M)">🔊</button>
+<div id="wrap"><canvas id="c"></canvas></div>
+<div class="pad" id="padL"><div class="btn" id="bLeft">◀</div><div class="btn" id="bRight">▶</div></div>
+<div class="pad" id="padR"><div class="btn" id="bUpper" aria-label="Uppercut">UPPER</div><div class="btn" id="bPunch">POW</div><div class="btn" id="bJump">JUMP</div></div>
+<script src="js/kockaStudio.js"></script>
+<script src="js/levels/issue1.js"></script>
+<script src="js/levels/issue2.js"></script>
+<script src="js/levels/issue3.js"></script>
+<script src="js/levels/annual.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

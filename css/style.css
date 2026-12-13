@@ -1,0 +1,24 @@
+  /* Fonts ship with the game (SIL Open Font License, see assets/fonts/OFL-*.txt). */
+  @font-face{font-family:'Bangers';font-style:normal;font-weight:400;font-display:swap;src:url('../assets/fonts/bangers.woff2') format('woff2')}
+  @font-face{font-family:'Comic Neue';font-style:normal;font-weight:700;font-display:swap;src:url('../assets/fonts/comic-neue-700.woff2') format('woff2')}
+  html,body{margin:0;height:100%;background:#1b1712;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;background:#f3ead6;box-shadow:0 0 0 4px #111,0 10px 40px rgba(0,0,0,.6)}
+  .pad{position:fixed;bottom:14px;display:flex;gap:12px;z-index:5}
+  #padL{left:14px} #padR{right:14px}
+  .btn{width:68px;height:68px;border-radius:50%;border:3px solid #111;background:rgba(255,250,235,.85);
+       font:26px 'Bangers',Impact,sans-serif;color:#111;display:flex;align-items:center;justify-content:center;
+       box-shadow:3px 3px 0 #111;touch-action:none}
+  .btn.on{background:#ffd23f;transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+  #bJump{background:rgba(120,200,255,.9)} #bPunch{background:rgba(255,110,90,.9)}
+  #bUpper{background:rgba(190,240,255,.9);font-size:18px}
+  @media (hover:hover) and (pointer:fine){.pad{display:none}}
+  #rot{position:fixed;top:10px;left:0;right:0;text-align:center;color:#f3ead6;font:15px 'Comic Neue',sans-serif;display:none;z-index:6}
+  @media (orientation:portrait) and (pointer:coarse){#rot{display:block}}
+  #bMute,#bPause{position:fixed;top:12px;z-index:7;width:44px;height:44px;border-radius:10px;border:3px solid #111;
+         background:#fffdf5;font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;
+         box-shadow:3px 3px 0 #111;cursor:pointer;padding:0;touch-action:manipulation}
+  #bMute{right:12px}
+  #bPause{right:64px}
+  #bMute:active,#bPause:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+  #bMute.muted{background:#ddd;opacity:.8}
