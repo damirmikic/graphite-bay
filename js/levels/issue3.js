@@ -13,7 +13,7 @@ window.ISSUES[2] = {
     {n:'sailor_flex',x:0,f:1},
     {n:'admiral_slash',x:235,f:-1,scale:1.18}
   ],
-  winSprites: [{n:'kid_wave',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'cadet_0',x:220,f:-1}],
+  winSprites: [{n:'kid_0',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'cadet_0',x:220,f:-1}],
   teaser: 'TRILOGY COMPLETE! GRAPHITE BAY IS FREE — THANK YOU FOR READING!',
   intro: [
     {

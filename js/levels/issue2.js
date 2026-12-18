@@ -9,7 +9,7 @@ window.ISSUES[1] = {
   coverBg: '#f6a868',
   coverDot: '#de7832',
   coverSprites: [{n:'cadet_hurt',x:-230,f:1},{n:'sailor_punch',x:0,f:1},{n:'hammer_raise',x:235,f:-1,tint:'rgba(45,75,115,.30)',scale:1.18}],
-  winSprites: [{n:'cadet_0',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'kid_wave',x:220,f:-1}],
+  winSprites: [{n:'cadet_0',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'kid_0',x:220,f:-1}],
   teaser: 'NEXT ISSUE — #3: THE ADMIRAL\'S IRONCLAD! BOARD THE DREADNOUGHT!',
   intro: [
     {
