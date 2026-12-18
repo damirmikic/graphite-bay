@@ -1595,8 +1595,8 @@ function drawWorld(){
       else if(n.scared) f = boss.dead ? 'cadet_0' : 'cadet_hurt';
       else f = 'cadet_0';
     }
-    else if(n.scared){ f = boss.dead ? 'kid_wave' : 'kid_hurt'; face = -1; }
-    else f = (Math.abs(P.x-n.x)<n.r && Math.floor(time*2)%2===0) ? 'kid_wave' : 'kid_0';
+    else if(n.scared){ f = boss.dead ? 'kid_0' : 'kid_hurt'; face = boss.dead ? 1 : -1; }
+    else f = 'kid_0';
     if(f==='cadet_0'||f==='kid_0') face = 1;
     spr(f, n.x, GROUND, face);
     if(n.cp) prop('flag', n.x+52, GROUND+3, 150, n.saluted?1:0.45);
