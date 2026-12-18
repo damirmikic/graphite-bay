@@ -8,7 +8,7 @@ The paper around a drawing becomes transparent; the paper inside the
 outline stays white, so characters don't look see-through.
 """
 from collections import deque
-import os, struct, subprocess, zlib
+import os, struct, subprocess, sys, zlib
 import numpy as np
 
 OUT = 'assets/sprites'
@@ -140,10 +140,11 @@ cut('source-art/actions-sheet.png',
      (2, 3): 'kid_hurt', (3, 0): 'sailor_ko', (3, 1): 'cadet_ko'},
     0.436, minfrac=0.005)
 
-# Victory / celebration poses (1x3 grid: kid_wave, sailor_flex, cadet_salute)
+# Victory / celebration poses (1x3 grid). kid_wave is skipped here: this sheet draws
+# the boy in another style, so tools/make_kid_wave.py builds it from kid_0 instead.
 cut('source-art/victory-sheet.jpg',
     [21, 341, 682, 1001], [22, 660],
-    {(0, 0): 'kid_wave', (0, 1): 'sailor_flex', (0, 2): 'cadet_salute'}, 0.29, inset=10, minfrac=0.05, thr=192)
+    {(0, 1): 'sailor_flex', (0, 2): 'cadet_salute'}, 0.29, inset=10, minfrac=0.05, thr=192)
 
 # Hammer enemy / Foreman Ironjaw sheet (2x5 grid: idle, 4-frame walk, raise, slam, exhaust, hurt, ko)
 cut('source-art/hammer-sheet.jpg',
@@ -185,3 +186,6 @@ for name, f in [('lamp', 0.6), ('flag', 0.55), ('rope', 0.7), ('barrel', 0.6), (
     p = f'{OUT}/{name}.png'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', p, '-vf', f'scale=round(iw*{f}):round(ih*{f}):flags=area', p + '.tmp.png'], check=True)
     os.replace(p + '.tmp.png', p)
+
+# The waving boy, built from his idle sprite so both frames match
+subprocess.run([sys.executable, 'tools/make_kid_wave.py'], check=True)
