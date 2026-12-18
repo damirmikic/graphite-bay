@@ -1592,8 +1592,8 @@ function drawWorld(){
     let f, face = P.x<n.x?-1:1;
     if(n.who==='cadet'){
       if(n.hurt) f = 'cadet_hurt';
-      else if(n.scared) f = boss.dead ? 'cadet_salute' : 'cadet_hurt';
-      else f = n.saluted ? 'cadet_salute' : 'cadet_0';
+      else if(n.scared) f = boss.dead ? 'cadet_0' : 'cadet_hurt';
+      else f = 'cadet_0';
     }
     else if(n.scared){ f = boss.dead ? 'kid_wave' : 'kid_hurt'; face = -1; }
     else f = (Math.abs(P.x-n.x)<n.r && Math.floor(time*2)%2===0) ? 'kid_wave' : 'kid_0';

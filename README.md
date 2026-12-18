@@ -55,7 +55,7 @@ Handy for testing: open the browser console and type `__game.P.x = 5050` (Panel 
 
 ## Adding new art
 
-Needs Python with `pip install opencv-python numpy`. Run the scripts from the project folder:
+Needs Python with `pip install opencv-python numpy pillow`. Run the scripts from the project folder:
 
 - **New poses:** save the scan into `source-art/`, add a `cut(...)` entry in `tools/cut_sprites.py`, run `python3 tools/cut_sprites.py`, and add the sprite name to `SPR` at the top of `js/game.js`.
 - **New backgrounds:** save as `source-art/background-N.png` and run `python3 tools/prep_backgrounds.py`.

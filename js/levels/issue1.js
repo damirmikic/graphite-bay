@@ -9,7 +9,7 @@ window.ISSUES[0] = {
   coverBg: '#ffd23f',
   coverDot: '#f5c518',
   coverSprites: [{n:'brute_5',x:-230,f:1},{n:'sailor_5',x:0,f:1},{n:'officer_raise',x:240,f:-1}],
-  winSprites: [{n:'kid_wave',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'cadet_salute',x:220,f:-1}],
+  winSprites: [{n:'kid_wave',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'cadet_0',x:220,f:-1}],
   teaser: 'NEXT ISSUE — #2: SHIPYARD SHOWDOWN! WHAT IS PROJECT IRONCLAD?',
   intro: [
     {

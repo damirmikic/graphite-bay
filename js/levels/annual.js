@@ -14,7 +14,7 @@ window.ISSUES[3] = {
     {n:'sailor_punch',x:0,f:1},
     {n:'admiral_slash',x:235,f:-1,scale:1.12}
   ],
-  winSprites: [{n:'cadet_salute',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'kid_wave',x:220,f:-1}],
+  winSprites: [{n:'cadet_0',x:-220,f:1},{n:'sailor_flex',x:0,f:1},{n:'kid_wave',x:220,f:-1}],
   teaser: 'ANNUAL CHAMPION! TRY FOR A FASTER BOSS RUSH TIME OR COLLECT ALL 8 STAMPS!',
   intro: [
     {
